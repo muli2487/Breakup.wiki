@@ -1,3 +1,3 @@
-# Welcome to the Breakup wiki!
+![logo](https://www.google.com/search?q=neural+network+basics&rlz=1C1GCEU_enUS894US895&sxsrf=ALeKk012ZBClp6HAgIS7qxjTQ5KmSJU6Rw:1586406270751&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiI7_Lxv9roAhUKvJ4KHWWCCYgQ_AUoA3oECBAQBQ&cshid=1586406467351813&biw=1920&bih=937#imgrc=m_rJbJXL2kwcEM)# Welcome to the Breakup wiki!
 
 ##Neural networks and deep learning are big topics in Computer Science and in the technology industry, they currently provide the best solutions to many problems in image recognition, speech recognition and natural language processing. Recently many papers have been published featuring AI that can learn to paint, build 3D Models, create user interfaces(pix2code), some create images given a sentence and there are many more incredible things being done everyday using neural networks.
